@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # Induced Saturation Lower Bound for the 4-Element Poset N (Lean 4.37.1)
 
 **Main result (machine-checked, zero Mathlib / zero `Std`):**
